@@ -176,3 +176,11 @@ import Slide20 from "./pages/20_content_mapper_result.vue";
 <script setup lang="ts">
 import Slide21 from "./pages/21_conclusion.vue";
 </script>
+
+---
+
+<Slide22 />
+
+<script setup lang="ts">
+import Slide22 from "./pages/22_closing_statement.vue";
+</script>

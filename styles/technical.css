@@ -133,8 +133,7 @@
 .slidev-layout .technical-footnote code,
 .slidev-layout .technical-location-flow code,
 .slidev-layout .technical-check code,
-.slidev-layout .technical-mapper code,
-.slidev-layout .technical-conclusion code {
+.slidev-layout .technical-mapper code {
   font-family: var(--deck-font-mono);
   font-size: 0.95em;
 }
@@ -323,8 +322,7 @@
   border-top: 0.14rem solid var(--deck-ink);
 }
 
-.slidev-layout .technical-mapper__side h2,
-.slidev-layout .technical-conclusion h2 {
+.slidev-layout .technical-mapper__side h2 {
   font-size: 1.6rem;
   font-weight: 850;
 }
@@ -346,38 +344,15 @@
   text-align: center;
 }
 
-.technical-conclusion {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem;
-  max-width: 54rem;
+.slidev-layout .technical-conclusion__lead {
+  margin-bottom: 1.6rem;
+  color: var(--deck-muted);
+  font-size: 1.25rem;
+  font-weight: 700;
 }
 
-.technical-conclusion-slide .technical-conclusion {
-  margin-top: 2.5rem;
-}
-
-.technical-conclusion > div {
-  min-height: 8rem;
-}
-
-.slidev-layout .technical-conclusion p {
-  max-width: 22rem;
-  margin-top: 1rem;
-  font-size: 1.45rem;
-  font-weight: 750;
-  line-height: 1.38;
-}
-
-.technical-conclusion-slide .slidev-layout .technical-footnote {
-  margin-top: 2rem;
-}
-
-.slidev-layout .technical-conclusion__example {
-  margin-top: 1.35rem;
-  font-size: 1.3rem;
-  font-weight: 750;
-  line-height: 1.3;
+.slidev-layout .technical-conclusion-slide .technical-route__row p {
+  font-size: 1.9rem;
 }
 
 .technical-virtual-map {
