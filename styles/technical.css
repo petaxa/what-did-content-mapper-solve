@@ -1,0 +1,688 @@
+.technical-cover-title {
+  display: block;
+  max-width: 52rem;
+  font-size: 5rem;
+  line-height: 1.16;
+}
+
+.technical-dsl-intro__preface,
+.technical-dsl-intro__main {
+  display: block;
+}
+
+.technical-dsl-intro .slidev-layout.deck-frame .technical-dsl-intro__preface {
+  margin-bottom: 1.15rem;
+  color: var(--deck-muted);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.technical-dsl-intro .slidev-layout.deck-frame .deck-description__title {
+  max-width: none;
+  font-size: 3rem;
+}
+
+.technical-dsl-intro__main {
+  white-space: nowrap;
+}
+
+.technical-definition .slidev-layout.deck-frame .deck-description__title {
+  max-width: 62rem;
+  font-size: 2.8rem;
+  line-height: 1.2;
+}
+
+.technical-definition__lead,
+.technical-definition__main {
+  display: block;
+}
+
+.technical-definition .slidev-layout.deck-frame .technical-definition__lead {
+  margin-bottom: 1rem;
+  color: var(--deck-muted);
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.slidev-layout .technical-code-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 2.2rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.85rem;
+  width: 100%;
+}
+
+.slidev-layout .technical-code-pair--equal {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+.technical-code-pair__arrow {
+  color: var(--deck-accent);
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.technical-code {
+  min-width: 0;
+  border: 1px solid rgba(123, 116, 104, 0.25);
+  border-radius: 0.35rem;
+  overflow: hidden;
+  background: var(--deck-code-bg);
+  color: var(--deck-code-ink);
+}
+
+.technical-code__label {
+  padding: 0.55rem 0.85rem;
+  border-bottom: 1px solid rgba(233, 228, 216, 0.13);
+  color: #9fbab5;
+  font-family: var(--deck-font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.slidev-layout .technical-code pre {
+  margin: 0;
+  padding: 0.65rem 0;
+  overflow: hidden;
+  font-family: var(--deck-font-mono);
+  font-size: 0.99rem;
+  line-height: 1.55;
+}
+
+.technical-code__line {
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr);
+  min-height: 1.55em;
+  padding-right: 0.55rem;
+  white-space: pre;
+}
+
+.technical-code__line--active {
+  background: rgba(47, 127, 122, 0.28);
+  color: #fff;
+}
+
+.technical-code__number {
+  padding-right: 0.7rem;
+  color: #8d969d;
+  text-align: right;
+  user-select: none;
+}
+
+.technical-code__line--active .technical-code__number {
+  color: #bddbd6;
+}
+
+.slidev-layout .technical-takeaway {
+  margin-top: 1.5rem;
+  font-size: 1.42rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.slidev-layout .technical-footnote {
+  margin-top: 0.35rem;
+  color: rgba(18, 23, 34, 0.7);
+  font-size: 1.04rem;
+  line-height: 1.4;
+}
+
+.slidev-layout .technical-footnote code,
+.slidev-layout .technical-location-flow code,
+.slidev-layout .technical-check code,
+.slidev-layout .technical-mapper code,
+.slidev-layout .technical-conclusion code {
+  font-family: var(--deck-font-mono);
+  font-size: 0.95em;
+}
+
+.technical-map {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  padding: 0.4rem 0;
+  border-top: 0.1rem solid var(--deck-rule);
+  border-bottom: 0.1rem solid var(--deck-rule);
+  font-size: 1.06rem;
+}
+
+.technical-map strong {
+  color: var(--deck-accent);
+}
+
+.technical-check {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: stretch;
+  gap: 1.5rem;
+  max-width: 54rem;
+}
+
+.technical-check__diagnostic {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.35rem;
+  border-left: 0.18rem solid var(--deck-accent);
+}
+
+.technical-check__diagnostic span {
+  color: var(--deck-muted);
+  font-size: 0.9rem;
+}
+
+.technical-check__diagnostic strong {
+  margin-top: 0.85rem;
+  font-size: 1.5rem;
+  line-height: 1.35;
+}
+
+.slidev-layout .technical-check__diagnostic p {
+  margin-top: 1rem;
+  color: var(--deck-muted);
+  font-size: 1.08rem;
+}
+
+.technical-location-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.6rem minmax(0, 1fr) 1.6rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.55rem;
+  padding-top: 1.25rem;
+}
+
+.technical-location-flow > div {
+  display: flex;
+  min-width: 0;
+  min-height: 10.5rem;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 0.85rem;
+  border-top: 0.14rem solid var(--deck-ink);
+}
+
+.technical-location-flow > div > span {
+  color: var(--deck-muted);
+  font-size: 1rem;
+}
+
+.technical-location-flow strong {
+  font-size: 1.75rem;
+}
+
+.technical-location-flow code {
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+
+.technical-location-flow__arrow {
+  color: var(--deck-accent);
+  font-size: 1.9rem;
+}
+
+.slidev-layout .technical-location-flow p {
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.slidev-layout .technical-key-message {
+  max-width: 53rem;
+  margin-top: 1.65rem;
+  font-size: 3.3rem;
+  font-weight: 900;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.technical-content-mapper-step .slidev-layout.deck-frame .deck-description__title {
+  font-size: 2.55rem;
+  line-height: 1.15;
+}
+
+.technical-route {
+  display: grid;
+  gap: 1.8rem;
+  max-width: 54rem;
+  margin-top: 2.3rem;
+}
+
+.technical-route__row {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 1.4rem;
+}
+
+.technical-route__row span {
+  color: var(--deck-muted);
+  font-family: var(--deck-font-mono);
+  font-size: 1rem;
+}
+
+.slidev-layout .technical-route__row p {
+  font-size: 1.72rem;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.technical-route--summary {
+  gap: 2.3rem;
+  margin-top: 0;
+}
+
+.technical-route--summary .technical-route__row span {
+  font-size: 1.25rem;
+}
+
+.slidev-layout .technical-route--summary .technical-route__row p {
+  font-size: 2.25rem;
+  line-height: 1.3;
+}
+
+.technical-flow-change .technical-route {
+  gap: 2.3rem;
+  max-width: 64rem;
+  margin-top: 0;
+}
+
+.technical-flow-change .technical-route__row span {
+  font-size: 1.25rem;
+}
+
+.technical-flow-change .slidev-layout .technical-route__row p {
+  font-size: 1.9rem;
+  line-height: 1.3;
+}
+
+.technical-flow-change__swap {
+  display: grid;
+}
+
+.technical-flow-change__swap p {
+  grid-area: 1 / 1;
+}
+
+.technical-flow-change .technical-route__row .technical-flow-change__new {
+  color: var(--deck-accent);
+}
+
+.technical-mapper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13rem minmax(0, 1fr);
+  gap: 1rem;
+  width: 100%;
+}
+
+.technical-mapper__side {
+  min-height: 14rem;
+  padding-top: 0.9rem;
+  border-top: 0.14rem solid var(--deck-ink);
+}
+
+.slidev-layout .technical-mapper__side h2,
+.slidev-layout .technical-conclusion h2 {
+  font-size: 1.6rem;
+  font-weight: 850;
+}
+
+.slidev-layout .technical-mapper__side p {
+  margin-top: 1.2rem;
+  font-size: 1.17rem;
+  line-height: 1.45;
+}
+
+.technical-mapper__exchange {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.4rem;
+  color: var(--deck-accent);
+  font-size: 1.03rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.technical-conclusion {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  max-width: 54rem;
+}
+
+.technical-conclusion-slide .technical-conclusion {
+  margin-top: 2.5rem;
+}
+
+.technical-conclusion > div {
+  min-height: 8rem;
+}
+
+.slidev-layout .technical-conclusion p {
+  max-width: 22rem;
+  margin-top: 1rem;
+  font-size: 1.45rem;
+  font-weight: 750;
+  line-height: 1.38;
+}
+
+.technical-conclusion-slide .slidev-layout .technical-footnote {
+  margin-top: 2rem;
+}
+
+.slidev-layout .technical-conclusion__example {
+  margin-top: 1.35rem;
+  font-size: 1.3rem;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.technical-virtual-map {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) 2.2rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.8rem;
+  width: min(54rem, 100%);
+}
+
+.technical-map-slide .deck-description__body {
+  margin-top: 4.5rem;
+}
+
+.technical-virtual-map .technical-code pre {
+  padding: 1.1rem 0;
+  font-size: 1.28rem;
+}
+
+.technical-virtual-map .technical-code__line {
+  min-height: 1.98rem;
+}
+
+.technical-virtual-map__arrows {
+  padding-top: 3.43rem;
+  color: var(--deck-accent);
+  font-size: 1.55rem;
+  text-align: center;
+}
+
+.technical-virtual-map__arrows > span,
+.technical-virtual-map__source-lines > strong {
+  display: block;
+  height: 1.98rem;
+  line-height: 1.98rem;
+}
+
+.technical-virtual-map__source-label {
+  height: 2.33rem;
+  display: flex;
+  align-items: center;
+  color: var(--deck-muted);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.technical-virtual-map__source-lines {
+  padding-top: 1.1rem;
+}
+
+.technical-virtual-map__source-lines > strong {
+  color: var(--deck-ink);
+  font-size: 1.4rem;
+}
+
+.technical-virtual-map + .technical-takeaway {
+  margin-top: 1.1rem;
+}
+
+.technical-diagnostic-stage {
+  max-width: 54rem;
+}
+
+.technical-diagnostic {
+  min-width: 0;
+  min-height: 12rem;
+  padding: 1.25rem 1.5rem;
+  border-left: 0.2rem solid var(--deck-accent);
+  background: rgba(47, 127, 122, 0.07);
+}
+
+.slidev-layout .technical-diagnostic__message {
+  margin-top: 0.8rem;
+  font-family: var(--deck-font-mono);
+  font-size: 1.19rem;
+  font-weight: 700;
+  line-height: 1.36;
+  overflow-wrap: anywhere;
+}
+
+.technical-diagnostic__location {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.2rem;
+  font-family: var(--deck-font-mono);
+  font-size: 1.1rem;
+}
+
+.technical-diagnostic__location > span:first-child {
+  color: var(--deck-muted);
+  font-family: var(--deck-font-sans);
+  font-size: 0.95rem;
+}
+
+.technical-diagnostic__location del {
+  color: var(--deck-muted);
+  text-decoration-thickness: 0.13rem;
+}
+
+.technical-diagnostic__location strong {
+  color: #195e5a;
+  font-size: 1.28rem;
+}
+
+.technical-diagnostic__arrow {
+  color: var(--deck-accent);
+  font-weight: 800;
+}
+
+.slidev-layout .technical-key-note {
+  margin-top: 1.4rem;
+  color: var(--deck-muted);
+  font-size: 1.27rem;
+  line-height: 1.35;
+}
+
+.technical-editor {
+  position: relative;
+  width: min(54rem, 100%);
+  height: 14.5rem;
+  overflow: hidden;
+  border: 1px solid #323338;
+  border-radius: 0.28rem;
+  background: #1e1e1e;
+  box-shadow: var(--deck-shadow);
+  color: #d4d4d4;
+  font-family: var(--deck-font-mono);
+}
+
+.technical-editor__chrome {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  height: 2rem;
+  background: #252526;
+  font-size: 0.76rem;
+}
+
+.technical-editor__tab {
+  display: grid;
+  align-self: stretch;
+  place-items: center;
+  min-width: 8rem;
+  border-top: 0.12rem solid #58a6b2;
+  background: #1e1e1e;
+  color: #f1f1f1;
+}
+
+.technical-editor__code {
+  padding: 0.5rem 0;
+  font-size: 1.02rem;
+  line-height: 1.45;
+}
+
+.technical-editor__code > div {
+  display: grid;
+  grid-template-columns: 3.3rem minmax(0, 1fr);
+  min-height: 1.45em;
+}
+
+.technical-editor__code > div > span {
+  padding-right: 0.9rem;
+  color: #858585;
+  text-align: right;
+}
+
+.slidev-layout .technical-editor__code code {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #d4d4d4;
+  font-family: inherit;
+  white-space: pre;
+  -webkit-text-fill-color: currentColor;
+}
+
+.technical-editor__active {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.technical-editor__active mark {
+  position: relative;
+  display: inline-block;
+  background: transparent;
+  color: #d4d4d4;
+  text-decoration: none;
+}
+
+.technical-editor__active mark::after,
+.technical-editor--virtual .twoslash-error::after {
+  position: absolute;
+  right: 0;
+  bottom: -0.17rem;
+  left: 0;
+  height: 0.3rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 5'%3E%3Cpath d='M0 2.5 C1 0.5 3 0.5 4 2.5 S7 4.5 8 2.5' fill='none' stroke='%23F14C4C' stroke-width='1.4'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 0.5rem 0.3rem;
+  content: "";
+  pointer-events: none;
+}
+
+.technical-editor + .technical-takeaway {
+  margin-top: 0.9rem;
+}
+
+.slidev-layout .technical-editor--virtual .shiki {
+  margin: 0;
+  padding: 0.7rem 0;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  font-family: var(--deck-font-mono);
+  font-size: 1.13rem;
+  line-height: 1.6;
+}
+
+.technical-editor--virtual .shiki code {
+  display: block;
+  counter-reset: virtual-line;
+  white-space: normal;
+}
+
+.technical-editor--virtual .shiki .line {
+  position: relative;
+  display: block;
+  min-height: 1.6em;
+  padding-left: 3.3rem;
+  white-space: pre;
+}
+
+.technical-editor--virtual .shiki .line::before {
+  position: absolute;
+  left: 0;
+  width: 2.4rem;
+  color: #858585;
+  content: counter(virtual-line);
+  counter-increment: virtual-line;
+  text-align: right;
+}
+
+.technical-editor--virtual .shiki .line:nth-child(2) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.technical-editor--virtual .twoslash-popup-container {
+  display: none;
+}
+
+.technical-editor--virtual .twoslash-error {
+  position: relative;
+  display: inline-block;
+  background-image: none !important;
+  text-decoration: none !important;
+}
+
+.technical-editor .technical-diagnostic {
+  position: absolute;
+  top: 3.25rem;
+  right: 1.1rem;
+  width: 30.5rem;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #505050;
+  border-radius: 0;
+  background: #252526;
+  box-shadow: 0 0.7rem 1.8rem rgba(0, 0, 0, 0.48);
+  color: #d4d4d4;
+}
+
+.slidev-layout .technical-editor .technical-diagnostic__message {
+  margin: 0;
+  padding: 0.8rem 0.9rem;
+  color: #e5e5e5;
+  font-family: var(--deck-font-mono);
+  font-size: 1.08rem;
+  font-weight: 500;
+  line-height: 1.38;
+  overflow-wrap: normal;
+}
+
+.technical-editor .technical-diagnostic__location {
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0.63rem 0.9rem;
+  border-top: 1px solid #3b3b3b;
+  background: #202020;
+  font-size: 0.93rem;
+}
+
+.technical-editor .technical-diagnostic__location > span:first-child,
+.technical-editor .technical-diagnostic__location del {
+  color: #aaa;
+  font-size: 0.93rem;
+}
+
+.technical-editor .technical-diagnostic__location del {
+  text-decoration-color: #f14c4c;
+  text-decoration-thickness: 0.1rem;
+}
+
+.technical-editor .technical-diagnostic__location strong {
+  color: #b1ded5;
+  font-size: 0.97rem;
+}

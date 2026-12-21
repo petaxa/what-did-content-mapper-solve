@@ -3,6 +3,10 @@ import { defineConfig } from "vite-plus";
 export default defineConfig({
   run: {
     tasks: {
+      diagnostic: {
+        command: "node scripts/generate-diagnostic.mjs",
+        cache: false,
+      },
       specs: {
         command: "vp dev --config specs-review/vite.config.ts",
         cache: false,
@@ -10,11 +14,16 @@ export default defineConfig({
       dev: {
         command: "slidev",
         cache: false,
+        dependsOn: ["diagnostic"],
       },
-      build: "slidev build",
+      build: {
+        command: "slidev build",
+        dependsOn: ["diagnostic"],
+      },
       export: {
         command: "slidev export",
         cache: false,
+        dependsOn: ["diagnostic"],
       },
     },
   },

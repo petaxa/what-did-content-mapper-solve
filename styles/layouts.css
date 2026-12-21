@@ -55,13 +55,6 @@
   line-height: 1;
 }
 
-.deck-frame__section-line {
-  display: block;
-  width: 10.8rem;
-  height: 0.125rem;
-  background: var(--deck-rule);
-}
-
 .deck-frame__footer {
   position: absolute;
   right: 4.5rem;
@@ -82,13 +75,6 @@
 .deck-frame__footer-label {
   flex: 0 0 auto;
   white-space: nowrap;
-}
-
-.deck-frame__footer-line {
-  display: block;
-  flex: 1 1 auto;
-  height: 0.075rem;
-  background: var(--deck-rule);
 }
 
 .deck-cover__content {
