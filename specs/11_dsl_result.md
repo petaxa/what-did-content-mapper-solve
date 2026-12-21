@@ -24,7 +24,7 @@
 
 ## 維持すること
 
-型の判定は TypeScript。元の DSL に診断を示す結果は Content Mapper 経由でも同じ。19ページと同じ体裁を使う。
+型の判定は TypeScript。元の DSL に診断を示す結果は Content Mapper 経由でも同じ。20ページと同じ体裁を使う。
 
 ## 出典
 

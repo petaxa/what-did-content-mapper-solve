@@ -6,7 +6,7 @@ import VirtualLineMap from "../components/VirtualLineMap.vue";
 <template>
   <DeckSlide
     class="technical-map-slide technical-content-mapper-step"
-    section-label="Content Mapper · 2/5"
+    section-label="Content Mapper · 3/6"
     title="mapper が仮想 TS と位置対応を返す"
     variant="default"
   >

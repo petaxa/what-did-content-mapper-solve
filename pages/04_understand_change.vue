@@ -4,6 +4,6 @@ import DeckSlide from "../components/DeckSlide.vue";
 
 <template>
   <DeckSlide variant="center">
-    <template #title>何がどう変わるのかを<br />理解しよう 🔥</template>
+    <template #title>何がどう変わるのかを理解しよう</template>
   </DeckSlide>
 </template>

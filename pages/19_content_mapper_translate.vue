@@ -6,10 +6,11 @@ import VirtualEditorPreview from "../components/VirtualEditorPreview.vue";
 <template>
   <DeckSlide
     class="technical-content-mapper-step"
-    section-label="Content Mapper · 3/5"
-    title="TypeScript が仮想 TS を型チェックする"
+    section-label="Content Mapper · 5/6"
+    title="TypeScript が診断を元の位置に戻す"
     variant="default"
   >
-    <VirtualEditorPreview />
+    <VirtualEditorPreview mapped />
+    <p class="technical-takeaway">診断文は変えず、位置情報だけを対応表で書き換える</p>
   </DeckSlide>
 </template>

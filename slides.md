@@ -126,7 +126,7 @@ import Slide14 from "./pages/14_content_mappers_flow.vue";
 <Slide15 />
 
 <script setup lang="ts">
-import Slide15 from "./pages/15_content_mapper_virtual.vue";
+import Slide15 from "./pages/15_content_mapper_inputs.vue";
 </script>
 
 ---
@@ -134,7 +134,7 @@ import Slide15 from "./pages/15_content_mapper_virtual.vue";
 <Slide16 />
 
 <script setup lang="ts">
-import Slide16 from "./pages/16_content_mapper_map.vue";
+import Slide16 from "./pages/16_content_mapper_virtual.vue";
 </script>
 
 ---
@@ -142,7 +142,7 @@ import Slide16 from "./pages/16_content_mapper_map.vue";
 <Slide17 />
 
 <script setup lang="ts">
-import Slide17 from "./pages/17_content_mapper_typecheck.vue";
+import Slide17 from "./pages/17_content_mapper_map.vue";
 </script>
 
 ---
@@ -150,7 +150,7 @@ import Slide17 from "./pages/17_content_mapper_typecheck.vue";
 <Slide18 />
 
 <script setup lang="ts">
-import Slide18 from "./pages/18_content_mapper_translate.vue";
+import Slide18 from "./pages/18_content_mapper_typecheck.vue";
 </script>
 
 ---
@@ -158,7 +158,7 @@ import Slide18 from "./pages/18_content_mapper_translate.vue";
 <Slide19 />
 
 <script setup lang="ts">
-import Slide19 from "./pages/19_content_mapper_result.vue";
+import Slide19 from "./pages/19_content_mapper_translate.vue";
 </script>
 
 ---
@@ -166,5 +166,13 @@ import Slide19 from "./pages/19_content_mapper_result.vue";
 <Slide20 />
 
 <script setup lang="ts">
-import Slide20 from "./pages/20_conclusion.vue";
+import Slide20 from "./pages/20_content_mapper_result.vue";
+</script>
+
+---
+
+<Slide21 />
+
+<script setup lang="ts">
+import Slide21 from "./pages/21_conclusion.vue";
 </script>

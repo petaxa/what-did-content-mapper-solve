@@ -1,15 +1,15 @@
 <script setup lang="ts">
 import DeckSlide from "../components/DeckSlide.vue";
-import EditorPreview from "../components/EditorPreview.vue";
+import VirtualEditorPreview from "../components/VirtualEditorPreview.vue";
 </script>
 
 <template>
   <DeckSlide
     class="technical-content-mapper-step"
-    section-label="Content Mapper · 5/5"
-    title="エディタが DSL に型エラーを表示する"
+    section-label="Content Mapper · 4/6"
+    title="TypeScript が仮想 TS を型チェックする"
     variant="default"
   >
-    <EditorPreview />
+    <VirtualEditorPreview />
   </DeckSlide>
 </template>

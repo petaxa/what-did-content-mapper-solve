@@ -25,7 +25,7 @@ VS Code 風の `virtual.ts` エディタ画面を大きく置く。`toUpperCase`
 
 ## 維持すること
 
-DSL 側のツールが型を判定するように見せない。Content Mapper 経由でも型を判定するのは TypeScript。17ページと同じ体裁を使う。
+DSL 側のツールが型を判定するように見せない。Content Mapper 経由でも型を判定するのは TypeScript。18ページと同じ体裁を使う。
 
 ## 出典
 

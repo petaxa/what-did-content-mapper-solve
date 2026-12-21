@@ -386,6 +386,7 @@
   align-items: start;
   gap: 0.8rem;
   width: min(54rem, 100%);
+  --technical-virtual-map-row: 3.2rem;
 }
 
 .technical-map-slide .deck-description__body {
@@ -398,21 +399,22 @@
 }
 
 .technical-virtual-map .technical-code__line {
-  min-height: 1.98rem;
+  align-items: center;
+  min-height: var(--technical-virtual-map-row);
 }
 
 .technical-virtual-map__arrows {
-  padding-top: 3.43rem;
+  padding-top: 3.53rem;
   color: var(--deck-accent);
-  font-size: 1.55rem;
+  font-size: 2rem;
   text-align: center;
 }
 
 .technical-virtual-map__arrows > span,
 .technical-virtual-map__source-lines > strong {
   display: block;
-  height: 1.98rem;
-  line-height: 1.98rem;
+  height: var(--technical-virtual-map-row);
+  line-height: var(--technical-virtual-map-row);
 }
 
 .technical-virtual-map__source-label {
@@ -425,12 +427,12 @@
 }
 
 .technical-virtual-map__source-lines {
-  padding-top: 1.1rem;
+  padding-top: 1.2rem;
 }
 
 .technical-virtual-map__source-lines > strong {
   color: var(--deck-ink);
-  font-size: 1.4rem;
+  font-size: 2.4rem;
 }
 
 .technical-virtual-map + .technical-takeaway {

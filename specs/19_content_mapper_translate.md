@@ -1,6 +1,6 @@
-# 18 TypeScript が診断を元の位置に戻す
+# 19 TypeScript が診断を元の位置に戻す
 
-- 実装: `../pages/18_content_mapper_translate.vue`
+- 実装: `../pages/19_content_mapper_translate.vue`
 
 ## 目的
 
@@ -15,7 +15,7 @@ TypeScript が mapper の対応表を使って、診断の位置情報を元の 
 
 ## レイアウト
 
-基本形の診断位置ページと同じ VS Code 風の `virtual.ts` エディタ画面とホバーカードを使い、位置情報を同じ旧→新の配置で示す。補足は診断文を変えず位置情報だけを変換することを示す。章ラベルは「Content Mapper · 4/5」、見出しは「TypeScript が診断を元の位置に戻す」を一行で示す。
+基本形の診断位置ページと同じ VS Code 風の `virtual.ts` エディタ画面とホバーカードを使い、位置情報を同じ旧→新の配置で示す。補足は診断文を変えず位置情報だけを変換することを示す。章ラベルは「Content Mapper · 5/6」、見出しは「TypeScript が診断を元の位置に戻す」を一行で示す。
 診断文の文字サイズと一本の波線も前半と揃える。
 エディタ上部は `virtual.ts` のタブだけとし、ホバーカードには独立した見出しを置かない。
 

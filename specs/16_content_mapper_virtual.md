@@ -1,6 +1,6 @@
-# 15 TypeScript が mapper に変換を依頼する
+# 16 TypeScript が mapper に変換を依頼する
 
-- 実装: `../pages/15_content_mapper_virtual.vue`
+- 実装: `../pages/16_content_mapper_virtual.vue`
 
 ## 目的
 
@@ -14,7 +14,7 @@ TypeScript が対象の DSL ファイルを見つけ、mapper に変換を依頼
 
 ## レイアウト
 
-基本形の「仮想 TS を作る」と同じ左右のコード配置と大きさを使う。章ラベルは「Content Mapper · 1/5」、見出しは「TypeScript が mapper に変換を依頼する」を一行で示す。右のコードには「mapper が返す仮想 TS」と付ける。
+基本形の「仮想 TS を作る」と同じ左右のコード配置と大きさを使う。章ラベルは「Content Mapper · 2/6」、見出しは「TypeScript が mapper に変換を依頼する」を一行で示す。右のコードには「mapper が返す仮想 TS」と付ける。
 
 ## 振る舞い
 

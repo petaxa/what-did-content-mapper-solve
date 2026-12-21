@@ -7,7 +7,7 @@ import { virtualLines, vueLines } from "../examples/typecheck";
 <template>
   <DeckSlide
     class="technical-content-mapper-step"
-    section-label="Content Mapper · 1/5"
+    section-label="Content Mapper · 2/6"
     title="TypeScript が mapper に変換を依頼する"
     variant="default"
   >

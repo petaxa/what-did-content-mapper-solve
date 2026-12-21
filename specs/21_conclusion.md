@@ -1,6 +1,6 @@
-# 20 TypeScript が DSL を取り込む
+# 21 TypeScript が DSL を取り込む
 
-- 実装: `../pages/20_conclusion.vue`
+- 実装: `../pages/21_conclusion.vue`
 
 ## 目的
 
