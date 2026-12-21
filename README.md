@@ -48,8 +48,8 @@ ox-content（`@ox-content/napi`）でMarkdownをHTMLに変換し、見出し、�
 
 ## GitHub Pages へのデプロイ
 
-`main` または `master` ブランチへ push すると、`.github/workflows/deploy.yml` が Slidev をビルドして GitHub Pages へデプロイします。手動実行にも対応しています。
+`main` ブランチへ push すると、`.github/workflows/deploy.yml` が Slidev をビルドして GitHub Pages へデプロイします。手動実行にも対応しています。
 
-workflow は lockfile から npm / pnpm / Yarn / Bun を判定します。通常のリポジトリでは `/<repository-name>/`、`*.github.io` リポジトリでは `/` をベースパスとして自動設定します。
+workflow は pnpm 12.30.1 と Node.js 24.14.0 を用意し、ロックファイルに従って依存関係をインストールします。Slidev は相対ベースパスでビルドするため、このリポジトリの GitHub Pages の URL でもアセットを読み込めます。
 
 GitHub リポジトリの **Settings → Pages → Build and deployment → Source** が **GitHub Actions** になっていることを確認してください。Vercel や Netlify の設定ファイルは使用しません。
