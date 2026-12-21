@@ -15,7 +15,7 @@ import DeckSlide from "../components/DeckSlide.vue";
       </div>
       <div class="technical-route__row">
         <span>03</span>
-        <p>診断を元の DSL の位置に戻す</p>
+        <p>結果を元の DSL の位置に戻す</p>
       </div>
     </div>
   </DeckSlide>

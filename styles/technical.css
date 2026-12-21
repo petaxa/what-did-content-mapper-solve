@@ -1,3 +1,7 @@
+.technical-title-slide .deck-cover__content {
+  top: 33%;
+}
+
 .technical-cover-title {
   display: block;
   max-width: 52rem;
